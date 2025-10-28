@@ -1,0 +1,25 @@
+# Build directories
+build/
+lib/
+
+# Compiled executables
+*.exe
+*.o
+*.a
+*.dll
+
+# IDE files
+.vscode/
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.sln
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
